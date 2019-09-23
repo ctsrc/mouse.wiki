@@ -83,7 +83,7 @@ Plug the electronics assembly into your computer. The buttons should be clicking
 
 Congrats, you finished flashing the firmware! Give yourself a pat on the back.
 
-You're ready to get on with this thing. Head over to `1. Electronics Assembly` to continue assembling your Ploopy Mouse.
+You're ready to get on with this thing. Head over to [[1. Electronics assembly]] to continue assembling your Ploopy Mouse.
 
 # Common Problems
 In general, Google is going to be very helpful when trying to discover the causes of problems. That's because we're using Arduino, and Arduino is very popular. If you're having problems, take a quick look here first, then dive into the Net.
