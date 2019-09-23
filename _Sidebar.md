@@ -17,3 +17,6 @@
 [[Appendix C: Firmware programming]]
 
 [[Appendix D: Hardware]]
+
+# Legal
+[[GNU Free Documentation License]]
