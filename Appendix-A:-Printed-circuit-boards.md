@@ -94,6 +94,7 @@ Lastly, you'll need to follow a set of special instructions to assemble the PMW3
 
 ## Step 5: All done!
 **TODO PIX a base PCB and a vertical PCB laid out side by side, fully soldered but not yet assembled**
+
 Congrats, you finished assembling the electronics! Pat yourself on the back.
 
 You'll need to program the microcontroller before it works. Head over to [[Appendix C: Firmware programming]] to get at it.
