@@ -9,7 +9,7 @@ Not everyone has access to a 3D-printer. That's why we sell complete sets of 3D-
 Consider it. You're a smartie. You'll get there.
 
 # Printing your own parts
-So, you have a printer and want to print your own parts? Great! There aren't really any specific steps, since very printer setup is different. All of the STLs are available, and if you need to make tweaks, you can alter the design files.
+So, you have a printer and want to print your own parts? Great! We don't have specific instructions, since every printer setup is different. All of the STLs are available, and if you need to make tweaks, you can alter the design files.
 
 Here are the settings we use when we print parts. **Note that these settings have only been tested on the Prusa i3 MK2.5S and MK3S.** If you have another printer, you may need to tweak these settings.
 
