@@ -75,10 +75,9 @@ Here's a complete list of components:
 **TODO PIX all tools necessary**
 - Base PCB
 - Vertical PCB
-- All components
+- All of the electronics components
 - A soldering iron
 - Solder
-- All components
 - A printout of the schematics
 
 Schematics can be found in `/hardware/electricals/production/base.pdf` and `/hardware/electricals/production/vertical.pdf`.
