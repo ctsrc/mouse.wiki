@@ -1,5 +1,5 @@
 # Buying hardware from us
-Getting all of the hardware on your own can be tricky because the parts you select may not fit perfectly. That's why we sell sets of Ploopy Mouse hardware **TODO put link to ploopy.co store here**. Here's why that's great for you:
+Getting all of the hardware on your own can be tricky because the parts you select may not fit perfectly. That's why we sell kits with everything you need to build a Ploopy Mouse **TODO put link to ploopy.co store here**. Here's why that's great for you:
 
 - Everything is guaranteed to fit together perfectly
 - Everything is guaranteed to work as intended
