@@ -1,7 +1,7 @@
 # Buying boards from us
-Getting the Ploopy Mouse boards made can be complex, and expensive, especially if you only need one set. That's why we sell sets of Ploopy Mouse boards **TODO put link to ploopy.co store here**. Here's why that's great for you:
+Getting the Ploopy Mouse boards made can be complex, and expensive, especially if you only need one set. That's why we sell Ploopy Trackball kits **TODO put link to ploopy.co store here**. Here's why that's great for you:
 
-**TODO PIX a base PCB and a vertical PCB laid out side by side, fully soldered but not yet assembled**
+![](https://lh3.googleusercontent.com/OPXtZRE86xohqVBj_fupg0KizY_I0JZK4J45xBDXKOGAzifSYQbllp3DxJvpA2wH1K0K09qHPrjUSyhConIZn742r1ZPtuGNXu5y3PBkl_A_XoA2j4t_aoNxt1wHtES-xhASRjch8rMeq0lBAnuEU9RbNJn5syVMEAW8GnJ9iJmyke_xMSrExRqNbz6JDng2aIeVLFbC7wh5gzKT5D_EJvuIagizoxRmZv17fOyJsBdZP93s6m2MWfug7Mxf8FYtMnVaY43zBfo_h_X7irp88kpwcOai6YZncbgpZfr47NgTK331VGmc6fmLovPVnkg9TBQnMFZLiLiKCKu3aBJ1z3YD3ZeLoJJUTsA1tWRBCuAZ3USvzIgJiQSAc9pRcbwDuPu3k4QmzsPPsaKmFJWpeaHvHgm_BOekJSI4sST30M_rPZcFg1pII-aFTE6YM1ml_849bzBGM2aIWaGAT5FF21uY0kJqqyRE6UsLWpUwkySNIGgkFw6r6xOnSZQhVf7nGKTSFOjQ0m9M4sxv4IDefuq6mkad-2pv8Q1BEBGo9jYo1nF33j1-cCRk_s4roo_qSyVgdAbJ7j7wGC-2qf_2oquEFjF8FLO3cwZSvk77BIeP-kqmcX-TLIGhEYUe1Vj3XZmZ7MFbVuqTaAavy5poJN-pXfV3CekWtK9iUdzmJiiTahPr3txA4RL-N0DSj9J_xZ5PfUmwjX_qfrBWChQ9MHwAOncs__RUv8So8EUdHLA6n8U=w1454-h969-no)
 
 - You get a base PCB with all components soldered
 - You get a vertical PCB with all components soldered
@@ -91,8 +91,6 @@ Lastly, you'll need to follow a set of special instructions to assemble the PMW3
 **MAKE SURE THAT THE PMW3360 IS ORIENTED CORRECTLY BEFORE YOU SOLDER IT!** This is a really easy step to mess up, so *DOUBLE-CHECK IT!*
 
 ## Step 5: All done!
-**TODO PIX a base PCB and a vertical PCB laid out side by side, fully soldered but not yet assembled**
-
 Congrats, you finished assembling the electronics! Pat yourself on the back.
 
 You'll need to program the microcontroller before it works. Head over to [[Appendix C: Firmware programming]] to get at it.
