@@ -70,7 +70,7 @@ Here's a complete list of components:
 - 2x resistor, 10k, 1%, 0805
 
 ## Step 3: Get the necessary tools
-**TODO PIX all tools necessary**
+
 - Base PCB
 - Vertical PCB
 - All of the electronics components
