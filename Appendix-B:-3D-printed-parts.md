@@ -1,5 +1,5 @@
 # Buying 3D-printed parts from us
-Not everyone has access to a 3D-printer. That's why we sell complete sets of 3D-printed parts for the Ploopy Mouse **TODO put link to ploopy.co store here**. Here's why that's great for you:
+Not everyone has access to a 3D-printer. That's why we sell kits with everything you need to build a Ploopy Mouse **TODO put link to ploopy.co store here**. Here's why that's great for you:
 
 - You get all of the 3D-printed parts, guaranteed free of manufacturing defects
 - Support material will be broken off for you, so you won't have to worry about breaking your parts while removing supports
